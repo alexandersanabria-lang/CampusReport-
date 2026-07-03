@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1037912224327",
+    "project_id": "campusreport-81b6c",
+    "storage_bucket": "campusreport-81b6c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1037912224327:android:2cac86781d97f9abf77762",
+        "android_client_info": {
+          "package_name": "com.tecsup.campusreport"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDMhDdnzWkdGXEJ1CfhvYCXWdaDL5E5DM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
